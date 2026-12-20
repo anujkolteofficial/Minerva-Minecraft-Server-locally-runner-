@@ -1,3 +1,15 @@
+<img width="2000" height="2000" alt="122404" src="https://github.com/user-attachments/assets/f39c2f01-7cd4-47ab-a866-0ac9082b6517" />
+<img width="1080" height="2305" alt="122552" src="https://github.com/user-attachments/assets/1a64724d-8b16-4ba5-a336-eae823df04d3" />
+<img width="1080" height="2282" alt="122550" src="https://github.com/user-attachments/assets/4ccafe65-6f9c-47f7-82c0-54e6cd911088" />
+<img width="1080" height="2310" alt="122548" src="https://github.com/user-attachments/assets/8b745c87-1008-4369-bbab-81e393cba7c3" />
+<img width="1080" height="2307" alt="122546" src="https://github.com/user-attachments/assets/965d93a2-7799-4f40-9ba1-0ab1f17c6939" />
+<img width="1080" height="2305" alt="122544" src="https://github.com/user-attachments/assets/0675e4f7-10b5-4c1c-bdac-5f23a50af2a3" />
+<img width="1080" height="2313" alt="122542" src="https://github.com/user-attachments/assets/b3d9fa5f-c871-49f2-8b1e-620219040edf" />
+<img width="1080" height="2307" alt="122540" src="https://github.com/user-attachments/assets/057ec8f2-a71f-475c-bc97-ac37984cfc80" />
+<img width="1080" height="2296" alt="122538" src="https://github.com/user-attachments/assets/0cd6c35a-0b9a-42ac-b1a1-a46e15bd9073" />
+<img width="1080" height="2310" alt="122536" src="https://github.com/user-attachments/assets/53f4b310-eea6-40e3-af77-ac387a517259" />
+<img width="1080" height="2316" alt="122534" src="https://github.com/user-attachments/assets/8ce837c8-0f66-4805-879a-ff46dd0ab2a7" />
+<img width="1600" height="1600" alt="122599" src="https://github.com/user-attachments/assets/018a5cf6-a12c-4109-a7cc-ef9dc38b319d" />
 Minerva – Your Minecraft Server, Your Rules.
 
 A powerful, fully automated Minecraft server hosting and management application for Android.
