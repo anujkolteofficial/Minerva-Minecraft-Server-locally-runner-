@@ -1,7 +1,8 @@
 {
   "versionCode": 6,
   "versionName": "6.0",
-  "apkUrl": "https://github.com/anujkolteofficial/Minerva-Minecraft-Server-locally-runner-/releases/download/V5/Minerva.1.apk",
-  "changelog": "Bug fixes and performance improvements.",
+  "apkUrl": "https://github.com/anujkolteofficial/Minerva-Minecraft-Server-locally-runner-/releases/tag/V6",
+  "changelog": "Changelog:-1) New Setting tab introduced 
+  2) New Fully Functional OTA update system introduced.",
   "forceUpdate": false
 }
