@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "5.0",
+  "versionCode": 6,
+  "versionName": "6.0",
   "apkUrl": "https://github.com/anujkolteofficial/Minerva-Minecraft-Server-locally-runner-/releases/download/V6/Minerva-6.0.apk",
   "changelog": "Bug fixes and performance improvements.",
   "forceUpdate": false
